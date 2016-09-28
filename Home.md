@@ -7,7 +7,7 @@ Welcome to the Descent2D wiki!
 1. GitHubにユーザ登録
 2. Git for Windowsをインストール<br>
     https://git-for-windows.github.io/
-3. Git Bushを起動したらすぐに使える。(たぶん)
+3. Git Bushを起動したらすぐに使える。(GitHubのユーザとパスワード入力が必要だったような)
 
 ## Unity
 
