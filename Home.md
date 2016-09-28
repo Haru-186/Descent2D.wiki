@@ -20,6 +20,24 @@ Welcome to the Descent2D wiki!
     Version Control の Mode を Visible Meta Files に変更する<br>
     Asset Serialization の Mode を Force Text に変更する
 
+## ブランチを作っての作業の進め方
+
+1. ローカルにブランチを作成する。(ブランチ名はわかりやすく)
+    ```git checkout -b <ブランチ名>```
+2. リモートに作成したブランチをプッシュする。
+　　　　```git push origin <ブランチ名>```
+3. ブランチで構成管理する。(commit -> push -> commit -> push -> ...)
+4. ローカルのmasterブランチにマージ
+    ```git checkout master```<br>
+    ```git merge <ブランチ名>```
+5. ローカルのmasterブランチをリモートにプッシュ
+    ```git push origin master```
+6. ローカルのブランチを削除
+    ```git branch -d <ブランチ名>```
+7. リモートのブランチを削除
+    ```git push origin :<ブランチ名>```
+
+
 # Gitコマンドリファレンス
 
 ## ログを見る
