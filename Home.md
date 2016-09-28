@@ -81,3 +81,8 @@ cloneを作ると構成管理が始まる。
 
 ## pull, fetch, merge について
 http://qiita.com/osamu1203/items/cb94ef9da02e1ec3e921
+
+pullは基本使う必要なし。(pull = fetch + merge)
+
+## リモートブランチを消しても、git branch -a で出てくるリモート追跡ブランチを消す
+```git fetch --prune```
