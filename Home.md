@@ -1,6 +1,6 @@
 Welcome to the Descent2D wiki!
 
-{{.toc}}
+{{toc}}
 
 # 環境構築
 
