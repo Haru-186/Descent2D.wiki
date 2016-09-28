@@ -13,7 +13,7 @@ Welcome to the Descent2D wiki!
 
 1. リポジトリのクローンをローカルに作成する。<br>
 　　```$ git clone https://github.com/Haru-186/Descent2D```
-2. Unityを開く。
+2. クローンを Unity を開く。
 3. メニュー「Edit」→「Project Settings」→「Editor」<br>
     Inspectorビューの Editor Settings を設定する<br>
     Version Control の Mode を Visible Meta Files に変更する<br>
