@@ -1,9 +1,9 @@
 Welcome to the Descent2D wiki!
 
-- [環境構築](#環境構築)
-  * [Git (作成中)](#git------)
-  * [Unity](#unity)
-  * [ブランチを作っての作業の進め方](#---------------)
+- [環境構築](#----)
+  * [Gitセットアップ](#git------)
+  * [Unityのセッティング](#unity-------)
+  * [ブランチを作って作業の始める](#--------------)
 - [Gitコマンドリファレンス](#git----------)
   * [ログを見る](#-----)
   * [リポジトリのクローンを作る](#-------------)
@@ -16,17 +16,16 @@ Welcome to the Descent2D wiki!
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-
 # 環境構築
 
-## Git (作成中)
+## Gitセットアップ
 
 1. GitHubにユーザ登録
 2. Git for Windowsをインストール<br>
     https://git-for-windows.github.io/
 3. Git Bushを起動したらすぐに使える。(GitHubのユーザとパスワード入力が必要だったような)
 
-## Unity
+## Unityのセッティング
 
 1. リポジトリのクローンをローカルに作成する。<br>
 　　```$ git clone https://github.com/Haru-186/Descent2D```
@@ -37,7 +36,7 @@ Welcome to the Descent2D wiki!
     Version Control の Mode を Visible Meta Files に変更する<br>
     Asset Serialization の Mode を Force Text に変更する
 
-## ブランチを作っての作業の進め方
+## ブランチを作って作業の始める
 
 1. ローカルにブランチを作成する。(ブランチ名はわかりやすく)<br>
     ```git checkout -b <ブランチ名>```
