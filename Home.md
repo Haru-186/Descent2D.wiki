@@ -22,19 +22,19 @@ Welcome to the Descent2D wiki!
 
 ## ブランチを作っての作業の進め方
 
-1. ローカルにブランチを作成する。(ブランチ名はわかりやすく)
+1. ローカルにブランチを作成する。(ブランチ名はわかりやすく)<br>
     ```git checkout -b <ブランチ名>```
-2. リモートに作成したブランチをプッシュする。
+2. リモートに作成したブランチをプッシュする。<br>
 　　　　```git push origin <ブランチ名>```
 3. ブランチで構成管理する。(commit -> push -> commit -> push -> ...)
-4. ローカルのmasterブランチにマージ
+4. ローカルのmasterブランチにマージ<br>
     ```git checkout master```<br>
     ```git merge <ブランチ名>```
-5. ローカルのmasterブランチをリモートにプッシュ
+5. ローカルのmasterブランチをリモートにプッシュ<br>
     ```git push origin master```
-6. ローカルのブランチを削除
+6. ローカルのブランチを削除<br>
     ```git branch -d <ブランチ名>```
-7. リモートのブランチを削除
+7. リモートのブランチを削除<br>
     ```git push origin :<ブランチ名>```
 
 
