@@ -1,5 +1,7 @@
 Welcome to the Descent2D wiki!
 
+{{.toc}}
+
 # 環境構築
 
 ## Git (作成中)
