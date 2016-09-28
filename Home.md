@@ -17,3 +17,36 @@ Welcome to the Descent2D wiki!
     Inspectorビューの Editor Settings を設定する<br>
     Version Control の Mode を Visible Meta Files に変更する<br>
     Asset Serialization の Mode を Force Text に変更する
+
+# Gitコマンドリファレンス
+
+## ログを見る
+```git log <num>```
+numで個数を指定可能。
+
+##　diffを見る。
+```git diff```
+diff表示中は、矢印キーでスクロール可。
+「:q」+Enter で終了。
+
+## リポジトリのクローンを作る
+```git clone <リポジトリのURL>```
+cloneを作ると構成管理が始まる。
+.gitフォルダを削除すると構成管理をやめられる。
+
+## ファイルの変更を確認
+```git status -s```
+どのファイルを変更したか確認できる。
+
+## ファイルの追加
+```git add <ファイル名>```
+ファイル名を 「*」 とすると、そのフォルダ以下のファイルすべてを追加する。
+
+## ローカルリポジトリにコミット
+```git commit -a```
+直ぐにコメントの入力モードに移行する。
+「i」キーを押すと入力可能になる。
+入力が完了したら、Esc -> 「:wq」 -> Enter とすると、コミットが完了。
+
+## ローカルリポジトリの内容をグローバルリポジトリにコミット(プッシュ)
+```git push```
