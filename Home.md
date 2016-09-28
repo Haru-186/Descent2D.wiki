@@ -5,8 +5,9 @@ Welcome to the Descent2D wiki!
 ## Git (作成中)
 
 1. GitHubにユーザ登録
-2. Tortoise Git (名前あってるか分からん) をインストール
-3. Git Bushを起動したらすぐに使える。
+2. Git for Windowsをインストール<br>
+    https://git-for-windows.github.io/
+3. Git Bushを起動したらすぐに使える。(たぶん)
 
 ## Unity
 
