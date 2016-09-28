@@ -60,3 +60,6 @@ cloneを作ると構成管理が始まる。
 ```git push origin <ブランチ名>```
 
 これをやると他の人に見えるようになる。
+
+## pull, fetch, merge について
+http://qiita.com/osamu1203/items/cb94ef9da02e1ec3e921
