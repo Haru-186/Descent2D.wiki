@@ -10,7 +10,7 @@ Welcome to the Descent2D wiki!
 
 ## Unity
 
-1. リポジトリのクローンをローカルに作成する。
+1. リポジトリのクローンをローカルに作成する。<br>
 　　```$ git clone https://github.com/Haru-186/Descent2D```
 2. Unityを開く。
 3. メニュー「Edit」→「Project Settings」→「Editor」<br>
