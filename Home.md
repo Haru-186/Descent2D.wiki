@@ -22,6 +22,7 @@ Welcome to the Descent2D wiki!
 
 ## ログを見る
 ```git log <num>```
+
 numで個数を指定可能。
 
 ##　diffを見る。
