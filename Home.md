@@ -25,6 +25,9 @@ Welcome to the Descent2D wiki!
     https://git-for-windows.github.io/
 3. Git Bushを起動したらすぐに使える。(GitHubのユーザとパスワード入力が必要だったような)
 
+一応書いたけど下のサイト見るのが手っ取り早い。
+http://qiita.com/ay3/items/8d758ebde41d256a32dc
+
 ## Unityのセッティング
 
 1. リポジトリのクローンをローカルに作成する。<br>
